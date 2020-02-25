@@ -28,3 +28,9 @@
 | comment     | text      | not null |
 | question_id | integer   | not null |
 | user_id     | integer   | not null |
+
+## topics
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null, unique      |

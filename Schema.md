@@ -1,1 +1,30 @@
-Schema placeholder
+## users
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| username        | string    | not null, unique      |
+| email           | string    | not null, unique      |
+| password_digest | string    | not null, unique      |
+| session_token   | string    | not null, unique      |
+
+
+## questions
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| user_id     | integer   | not null, foreign key |
+| topic_id    | integer   | not null, foreign key |
+| question    | string    | not null              |
+
+## answers
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| user_id     | integer   | not null, foreign key |
+| topic_id    | integer   | not null, foreign key |
+| question    | string    | not null              |
+
+## comments
+| column name | data type | details  |
+|-------------|-----------|----------|
+| comment     | text      | not null |
+| question_id | integer   | not null |
+| asker_id    | integer   | not null |

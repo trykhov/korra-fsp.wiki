@@ -27,4 +27,4 @@
 |-------------|-----------|----------|
 | comment     | text      | not null |
 | question_id | integer   | not null |
-| asker_id    | integer   | not null |
+| user_id     | integer   | not null |

@@ -13,19 +13,20 @@
 |-------------|-----------|-----------------------|
 | user_id     | integer   | not null, foreign key |
 | topic_id    | integer   | not null, foreign key |
-| question    | string    | not null              |
+| text        | string    | not null              |
 
 ## answers
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | user_id     | integer   | not null, foreign key |
 | topic_id    | integer   | not null, foreign key |
-| question    | string    | not null              |
+| question_id | integer   | not null, foreign key |
+| text        | text      | not null              |
 
 ## comments
 | column name | data type | details  |
 |-------------|-----------|----------|
-| comment     | text      | not null |
+| text        | text      | not null |
 | question_id | integer   | not null |
 | user_id     | integer   | not null |
 

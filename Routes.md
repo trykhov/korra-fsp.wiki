@@ -1,5 +1,6 @@
 ### Front-End Routes:
 * `/ =>` Home page / Feed
+* `/user/:username` => User profile page
 * `/signup` => Sign Up
 * `/login` => Log In
 * `/question/:id` => Question page

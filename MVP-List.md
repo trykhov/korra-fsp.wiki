@@ -1,21 +1,36 @@
 **1. User sign up and login**
 
-[ ] users are able to sign up 
+- [x] users are able to sign up 
 
-• users are able to login
+- [x] users are able to login
 
-• users are able to see their profile (x)
+_Bonus_
+
+[ ] users are able to see their profile
 
 **2. Questions**
 
-• users are able to ask questions
+- [x]  users are able to ask questions
 
-• users are able to answer questions
+- [x]  users are able to answer questions
 
-• can find question using URL
+- [x]  can find question using URL
 
-• user can delete question (x)
+- [ ]  user can delete question
 
-• user can edit question (x)
+- [ ]  user can edit question
 
 **3. Comments**
+
+- [x] users can comment on anwer
+
+_Bonus_
+- [ ] users can comment on a question 
+
+
+**4. Individuual Pages**
+
+- [x] user homepage shows questions
+
+- [x] user can navigate to question page by clicking on a question in the news feed
+ 
